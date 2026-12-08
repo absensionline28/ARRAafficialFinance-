@@ -1,0 +1,6 @@
+{
+  "version": "2.36.2-login-fix",
+  "name": "ARRafficialFinance",
+  "release": "2026-12-07",
+  "message": "Perbaikan login menggunakan RPC cpo_login pada database qratustrliiovbotrbpl; aktivasi admin lama dihapus dari layar login."
+}
